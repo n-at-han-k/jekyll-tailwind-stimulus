@@ -1,5 +1,7 @@
 # jekyll-tailwind-stimulus
 
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/n-at-han-k/jekyll-tailwind-stimulus)
+
 This is a barebones project to run jekyll with tailwind and stimulusjs on GitHub Pages.
 
 ## Usage
